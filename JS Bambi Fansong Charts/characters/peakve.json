@@ -1,73 +1,68 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				-5,
 				-17
 			],
-			"anim": "singDOWN",
+			"loop": false,
 			"fps": 24,
-			"name": "peakve down",
-			"indices": []
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "peakve down"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-30,
 				16
 			],
-			"anim": "singRIGHT",
+			"loop": false,
 			"fps": 24,
-			"name": "peakve right",
-			"indices": []
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "peakve right"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"anim": "idle",
+			"loop": false,
 			"fps": 24,
-			"name": "peakve idle",
-			"indices": []
+			"anim": "idle",
+			"indices": [],
+			"name": "peakve idle"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				27,
 				100
 			],
-			"anim": "singUP",
+			"loop": false,
 			"fps": 24,
-			"name": "peakve up",
-			"indices": []
+			"anim": "singUP",
+			"indices": [],
+			"name": "peakve up"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				74,
 				-14
 			],
-			"anim": "singLEFT",
+			"loop": false,
 			"fps": 24,
-			"name": "peakve left",
-			"indices": []
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "peakve left"
 		}
 	],
 	"vocals_file": "",
-	"losing_colors": [
-		15,
-		95,
-		255
-	],
 	"no_antialiasing": false,
 	"image": "characters/peakve",
 	"shake_duration": 0,
 	"position": [
-		-140,
-		300
+		-320,
+		100
 	],
 	"health_drain": false,
 	"shake_intensity": 0,
@@ -82,15 +77,10 @@
 	],
 	"drain_amount": 0,
 	"camera_position": [
-		-100,
-		0
+		100,
+		110
 	],
 	"sing_duration": 6.1,
 	"noteskin": null,
-	"winning_colors": [
-		15,
-		95,
-		255
-	],
-	"scale": 1
+	"scale": 0.7
 }

@@ -1,24 +1,25 @@
 <?xml version='1.0' encoding='utf-8'?>
 <TextureAtlas imagePath="peakbi.png">
-<SubTexture name="peakbi idle0000" x="0" y="0" width="346" height="324" frameX="-232" frameY="-116" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi idle0001" x="346" y="0" width="346" height="349" frameX="-232" frameY="-91" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi idle0002" x="692" y="0" width="346" height="369" frameX="-232" frameY="-70" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi idle0003" x="1038" y="0" width="346" height="388" frameX="-232" frameY="-51" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi idle0004" x="0" y="388" width="346" height="403" frameX="-232" frameY="-36" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi idle0005" x="346" y="388" width="346" height="413" frameX="-232" frameY="-26" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi left0000" x="692" y="388" width="350" height="420" frameX="-110" frameY="-20" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi left0001" x="1042" y="388" width="326" height="408" frameX="-146" frameY="-26" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi left0002" x="0" y="808" width="301" height="394" frameX="-182" frameY="-33" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi left0003" x="301" y="808" width="276" height="378" frameX="-218" frameY="-41" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi down0000" x="577" y="808" width="298" height="235" frameX="-256" frameY="-200" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi down0001" x="875" y="808" width="298" height="255" frameX="-256" frameY="-180" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi down0002" x="0" y="1202" width="298" height="276" frameX="-256" frameY="-159" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi down0003" x="298" y="1202" width="298" height="296" frameX="-256" frameY="-139" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi up0000" x="596" y="1202" width="420" height="302" frameX="-195" frameY="-11" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi up0001" x="1016" y="1202" width="420" height="281" frameX="-195" frameY="-33" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi up0002" x="0" y="1504" width="420" height="261" frameX="-195" frameY="-55" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi right0000" x="420" y="1504" width="504" height="344" frameX="-290" frameY="-58" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi right0001" x="924" y="1504" width="496" height="328" frameX="-286" frameY="-66" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi right0002" x="1420" y="1504" width="490" height="313" frameX="-280" frameY="-74" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakbi right0003" x="0" y="1848" width="480" height="298" frameX="-276" frameY="-81" frameWidth="800" frameHeight="450" />
+<SubTexture name="peakbi idle0000" x="0" y="0" width="544" height="510" frameX="-373" frameY="-187" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi idle0001" x="544" y="0" width="544" height="573" frameX="-373" frameY="-123" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi idle0002" x="1088" y="0" width="544" height="615" frameX="-373" frameY="-80" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi idle0003" x="1632" y="0" width="544" height="641" frameX="-373" frameY="-54" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi idle0004" x="0" y="641" width="544" height="654" frameX="-373" frameY="-41" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi idle0005" x="544" y="641" width="544" height="659" frameX="-373" frameY="-36" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi left0000" x="1088" y="641" width="549" height="662" frameX="-179" frameY="-34" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi left0001" x="1637" y="641" width="471" height="620" frameX="-298" frameY="-55" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi left0002" x="0" y="1303" width="439" height="600" frameX="-343" frameY="-65" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi left0003" x="439" y="1303" width="433" height="596" frameX="-350" frameY="-67" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi down0000" x="872" y="1303" width="614" height="369" frameX="-338" frameY="-320" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi down0001" x="1486" y="1303" width="614" height="439" frameX="-338" frameY="-251" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi down0002" x="0" y="1903" width="614" height="464" frameX="-338" frameY="-226" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi down0003" x="614" y="1903" width="614" height="467" frameX="-338" frameY="-223" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi up0000" x="1228" y="1903" width="664" height="475" frameX="-313" frameY="-19" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi up0001" x="1892" y="1903" width="664" height="406" frameX="-313" frameY="-93" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi up0002" x="0" y="2378" width="664" height="382" frameX="-313" frameY="-119" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi up0003" x="664" y="2378" width="664" height="378" frameX="-313" frameY="-123" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi right0000" x="1328" y="2378" width="795" height="542" frameX="-467" frameY="-94" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi right0001" x="2123" y="2378" width="773" height="490" frameX="-449" frameY="-120" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi right0002" x="0" y="2920" width="762" height="470" frameX="-444" frameY="-130" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakbi right0003" x="762" y="2920" width="761" height="468" frameX="-443" frameY="-131" frameWidth="1280" frameHeight="720" />
 </TextureAtlas>

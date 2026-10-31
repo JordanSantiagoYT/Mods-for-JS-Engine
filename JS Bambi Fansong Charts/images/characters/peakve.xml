@@ -1,21 +1,25 @@
 <?xml version='1.0' encoding='utf-8'?>
 <TextureAtlas imagePath="peakve.png">
-<SubTexture name="peakve idle0000" x="0" y="0" width="250" height="307" frameX="-280" frameY="-148" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve idle0001" x="250" y="0" width="250" height="332" frameX="-280" frameY="-122" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve idle0002" x="500" y="0" width="250" height="354" frameX="-280" frameY="-100" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve idle0003" x="750" y="0" width="250" height="372" frameX="-280" frameY="-81" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve idle0004" x="0" y="372" width="250" height="388" frameX="-280" frameY="-65" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve idle0005" x="250" y="372" width="250" height="399" frameX="-280" frameY="-54" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve left0000" x="500" y="372" width="315" height="398" frameX="-174" frameY="-38" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve left0001" x="815" y="372" width="298" height="401" frameX="-195" frameY="-36" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve left0002" x="0" y="773" width="280" height="402" frameX="-218" frameY="-35" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve down0000" x="280" y="773" width="309" height="260" frameX="-251" frameY="-174" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve down0001" x="589" y="773" width="309" height="276" frameX="-251" frameY="-158" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve down0002" x="898" y="773" width="309" height="293" frameX="-251" frameY="-142" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve up0000" x="0" y="1175" width="215" height="329" frameX="-294" frameY="-14" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve up0001" x="215" y="1175" width="214" height="315" frameX="-294" frameY="-29" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve up0002" x="429" y="1175" width="214" height="301" frameX="-294" frameY="-44" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve right0000" x="643" y="1175" width="398" height="396" frameX="-302" frameY="-32" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve right0001" x="0" y="1571" width="382" height="382" frameX="-300" frameY="-39" frameWidth="800" frameHeight="450" />
-<SubTexture name="peakve right0002" x="382" y="1571" width="366" height="364" frameX="-298" frameY="-48" frameWidth="800" frameHeight="450" />
+<SubTexture name="peakve idle0000" x="0" y="0" width="394" height="484" frameX="-448" frameY="-237" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve idle0001" x="394" y="0" width="394" height="549" frameX="-448" frameY="-171" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve idle0002" x="788" y="0" width="394" height="593" frameX="-448" frameY="-126" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve idle0003" x="1182" y="0" width="394" height="619" frameX="-448" frameY="-99" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve idle0004" x="1576" y="0" width="394" height="633" frameX="-448" frameY="-85" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve idle0005" x="0" y="633" width="394" height="638" frameX="-448" frameY="-80" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve left0000" x="394" y="633" width="497" height="629" frameX="-279" frameY="-61" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve left0001" x="891" y="633" width="438" height="636" frameX="-353" frameY="-56" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve left0002" x="1329" y="633" width="429" height="632" frameX="-367" frameY="-56" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve left0003" x="1758" y="633" width="428" height="631" frameX="-369" frameY="-57" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve down0000" x="0" y="1271" width="486" height="408" frameX="-402" frameY="-279" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve down0001" x="486" y="1271" width="486" height="465" frameX="-402" frameY="-225" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve down0002" x="972" y="1271" width="486" height="485" frameX="-402" frameY="-206" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve down0003" x="1458" y="1271" width="486" height="488" frameX="-402" frameY="-203" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve up0000" x="1944" y="1271" width="337" height="501" frameX="-471" frameY="-22" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve up0001" x="0" y="1772" width="337" height="455" frameX="-471" frameY="-73" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve up0002" x="337" y="1772" width="337" height="439" frameX="-471" frameY="-91" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve up0003" x="674" y="1772" width="337" height="436" frameX="-471" frameY="-94" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve right0000" x="1011" y="1772" width="563" height="606" frameX="-518" frameY="-62" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve right0001" x="1574" y="1772" width="505" height="560" frameX="-513" frameY="-85" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve right0002" x="0" y="2378" width="481" height="540" frameX="-512" frameY="-95" frameWidth="1280" frameHeight="720" />
+<SubTexture name="peakve right0003" x="481" y="2378" width="478" height="538" frameX="-512" frameY="-96" frameWidth="1280" frameHeight="720" />
 </TextureAtlas>

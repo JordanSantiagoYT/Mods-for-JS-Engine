@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="table.png"><SubTexture name="table idle0000" x="0" y="886" width="404" height="27" frameX="-178" frameY="-287" frameWidth="720" frameHeight="404" />
+<SubTexture name="table idle0001" x="192" y="771" width="286" height="111" frameX="-243" frameY="-204" frameWidth="720" frameHeight="404" />
+<SubTexture name="table idle0002" x="635" y="607" width="268" height="143" frameX="-250" frameY="-173" frameWidth="720" frameHeight="404" />
+<SubTexture name="table idle0003" x="367" y="607" width="268" height="145" frameX="-250" frameY="-171" frameWidth="720" frameHeight="404" />
+<SubTexture name="table right0000" x="382" y="315" width="372" height="273" frameX="-198" frameY="-65" frameWidth="720" frameHeight="404" />
+<SubTexture name="table right0001" x="0" y="315" width="382" height="292" frameX="-198" frameY="-49" frameWidth="720" frameHeight="404" />
+<SubTexture name="table right0002" x="393" y="0" width="387" height="303" frameX="-197" frameY="-42" frameWidth="720" frameHeight="404" />
+<SubTexture name="table right0003" x="0" y="0" width="393" height="315" frameX="-190" frameY="-41" frameWidth="720" frameHeight="404" />
+<SubTexture name="table left0000" x="190" y="607" width="177" height="154" frameX="-204" frameY="-156" frameWidth="720" frameHeight="404" />
+<SubTexture name="table left0001" x="0" y="607" width="190" height="164" frameX="-202" frameY="-151" frameWidth="720" frameHeight="404" />
+<SubTexture name="table left0002" x="780" y="390" width="161" height="165" frameX="-213" frameY="-144" frameWidth="720" frameHeight="404" />
+<SubTexture name="table left0003" x="780" y="200" width="166" height="190" frameX="-208" frameY="-137" frameWidth="720" frameHeight="404" />
+<SubTexture name="table up0000" x="0" y="886" width="404" height="27" frameX="-178" frameY="-287" frameWidth="720" frameHeight="404" />
+<SubTexture name="table up0001" x="780" y="0" width="225" height="200" frameX="-262" frameY="-55" frameWidth="720" frameHeight="404" />
+<SubTexture name="table up0002" x="780" y="0" width="225" height="200" frameX="-258" frameY="-15" frameWidth="720" frameHeight="404" />
+<SubTexture name="table up0003" x="780" y="0" width="225" height="200" frameX="-257" frameY="-7" frameWidth="720" frameHeight="404" />
+<SubTexture name="table down0000" x="0" y="771" width="192" height="115" frameX="-270" frameY="-203" frameWidth="720" frameHeight="404" />
+<SubTexture name="table down0001" x="478" y="771" width="195" height="91" frameX="-268" frameY="-226" frameWidth="720" frameHeight="404" />
+<SubTexture name="table down0002" x="673" y="771" width="272" height="27" frameX="-229" frameY="-289" frameWidth="720" frameHeight="404" />
+<SubTexture name="table down0003" x="382" y="588" width="312" height="15" frameX="-210" frameY="-300" frameWidth="720" frameHeight="404" />
+</TextureAtlas>

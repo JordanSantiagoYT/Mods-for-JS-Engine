@@ -1,0 +1,66 @@
+{
+	"song": {
+		"events": [
+			[
+				0,
+				[
+					[
+						"Camera Bopping",
+						"1",
+						"2"
+					]
+				]
+			],
+			[
+				26301.3698630137,
+				[
+					[
+						"Change Character",
+						"bf",
+						"bf-altAnim"
+					],
+					[
+						"Change Character",
+						"dad",
+						"bambi-house"
+					],
+					[
+						"Change Character",
+						"gf",
+						"daveNew"
+					]
+				]
+			],
+			[
+				78904.1095890412,
+				[
+					[
+						"Change Character",
+						"dad",
+						"peakbi"
+					],
+					[
+						"Change Character",
+						"gf",
+						"peakve"
+					],
+					[
+						"Change Character",
+						"bf",
+						"peakfriend"
+					]
+				]
+			],
+			[
+				79017.7459526775,
+				[
+					[
+						"Camera Bopping",
+						"4",
+						"1"
+					]
+				]
+			]
+		]
+	}
+}

@@ -3475,6 +3475,15 @@
 			]
 		],
 		[
+			"Peakve and Peakbi V",
+			"peaktrio",
+			[
+				12,
+				11,
+				240
+			]
+		],
+		[
 			"Escapism Upheaval",
 			"upheaval",
 			[
@@ -3544,6 +3553,24 @@
 				12,
 				181,
 				0
+			]
+		],
+		[
+			"Destruction Redux",
+			"bambi",
+			[
+				12,
+				181,
+				0
+			]
+		],
+		[
+			"Corroded V4",
+			"table",
+			[
+				211,
+				143,
+				84
 			]
 		]
 	],

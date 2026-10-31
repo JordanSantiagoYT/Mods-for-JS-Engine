@@ -57,17 +57,12 @@
 		}
 	],
 	"vocals_file": "",
-	"losing_colors": [
-		37,
-		191,
-		55
-	],
 	"no_antialiasing": false,
 	"image": "characters/peakbi",
 	"shake_duration": 0,
 	"position": [
-		-160,
-		300
+		-340,
+		130
 	],
 	"health_drain": false,
 	"shake_intensity": 0,
@@ -82,15 +77,10 @@
 	],
 	"drain_amount": 0,
 	"camera_position": [
-		-60,
-		10
+		120,
+		130
 	],
 	"sing_duration": 6.1,
 	"noteskin": null,
-	"winning_colors": [
-		37,
-		191,
-		55
-	],
-	"scale": 1
+	"scale": 0.7
 }
