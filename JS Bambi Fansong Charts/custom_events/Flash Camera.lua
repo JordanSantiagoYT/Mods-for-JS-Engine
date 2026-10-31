@@ -3,7 +3,6 @@ function trim(s)
 end
 
 function onEvent(n,v1,v2)
-	luaDebugMode = true
 	if n == 'Flash Camera' then
 		val2Split = stringSplit(v2, ',');
 		camera = val2Split[2];

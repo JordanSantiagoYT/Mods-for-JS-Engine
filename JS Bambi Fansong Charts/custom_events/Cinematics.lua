@@ -63,7 +63,6 @@ function onEvent(name,value1,value2)
 			doTweenAlpha('AlphaTween6', 'timeBar', 0, 0.25)
 			doTweenAlpha('AlphaTween7', 'timeBarBG', 0, 0.25)
 			doTweenAlpha('AlphaTween8', 'timeTxt', 0, 0.25)
-			doTweenAlpha('AlphaTween9', 'healthTxt', 0, 0.25)
 
 			for i = 0, getProperty('strumLineNotes.length')-1 do
 				if getPropertyFromGroup('strumLineNotes', i, 'alpha') > 0 and getPropertyFromGroup('strumLineNotes', i, 'visible') then
@@ -87,7 +86,6 @@ function onEvent(name,value1,value2)
 			doTweenAlpha('AlphaTween6', 'timeBar', 1, 0.25)
 			doTweenAlpha('AlphaTween7', 'timeBarBG', 1, 0.25)
 			doTweenAlpha('AlphaTween8', 'timeTxt', 1, 0.25)
-			doTweenAlpha('AlphaTween9', 'healthTxt', 1, 0.25)
 
 			for i = 0, getProperty('strumLineNotes.length')-1 do
 				if getPropertyFromGroup('strumLineNotes', i, 'alpha') > 0 and getPropertyFromGroup('strumLineNotes', i, 'visible') then
