@@ -1,0 +1,86 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-40,
+				0
+			],
+			"fps": 12,
+			"anim": "singLEFT",
+			"name": "left",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				-10
+			],
+			"fps": 12,
+			"anim": "singDOWN",
+			"name": "down",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 12,
+			"anim": "singUP",
+			"name": "up",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				9,
+				-2
+			],
+			"fps": 12,
+			"anim": "singRIGHT",
+			"name": "right",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "idle",
+			"loop": true,
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/manbi-1",
+	"shake_duration": 0,
+	"position": [
+		-190,
+		-20
+	],
+	"health_drain": false,
+	"shake_intensity": 0,
+	"healthicon": "nothing",
+	"shake_screen": false,
+	"drain_floor": 0,
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		255
+	],
+	"drain_amount": 0,
+	"camera_position": [
+		-310,
+		-50
+	],
+	"sing_duration": 6.1,
+	"noteskin": null,
+	"scale": 1.5000000000000004
+}

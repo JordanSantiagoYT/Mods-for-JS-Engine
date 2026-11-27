@@ -9,5 +9,6 @@ function onCreate()
 	makeLuaSprite('ThanosGround', 'azureBG/ThanosGround', 900, 700);
 	setLuaSpriteScrollFactor('ThanosGround', 1, 1);
 	scaleObject('ThanosGround', 0.6, 0.6);
+	setProperty('ThanosGround.color', getColorFromHex('0038d1'))
 	addLuaSprite('ThanosGround', false);
 end

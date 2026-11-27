@@ -5,7 +5,6 @@ function onCreate() --load the shit
     addHaxeLibrary('FlxTypeText', 'flixel.addons.text')
     addHaxeLibrary 'ClientPrefs'
     fixRH()
-    luaDebugMode = true
 	subText = subs
     if useFromText then
         subs = getTextFromFile('data/'..songPath..'/subs.txt')

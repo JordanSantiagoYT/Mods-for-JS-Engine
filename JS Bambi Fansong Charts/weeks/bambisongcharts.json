@@ -3556,7 +3556,34 @@
 			]
 		],
 		[
-			"Destruction Redux",
+			"Corroded V4",
+			"table",
+			[
+				211,
+				143,
+				84
+			]
+		],
+		[
+			"Stoic",
+			"nothing",
+			[
+				0,
+				0,
+				255
+			]
+		],
+		[
+			"Everlasting",
+			"daveVol1",
+			[
+				12,
+				11,
+				240
+			]
+		],
+		[
+			"Funny Bambi Song",
 			"bambi",
 			[
 				12,
@@ -3565,12 +3592,75 @@
 			]
 		],
 		[
-			"Corroded V4",
-			"table",
+			"Alacritous",
+			"bambi",
 			[
-				211,
-				143,
-				84
+				12,
+				181,
+				0
+			]
+		],
+		[
+			"Sprightly",
+			"daveVol1",
+			[
+				12,
+				11,
+				240
+			]
+		],
+		[
+			"Lets Chill",
+			"bambiKiruno",
+			[
+				49,
+				168,
+				47
+			]
+		],
+		[
+			"Apophenia",
+			"bambi",
+			[
+				12,
+				181,
+				0
+			]
+		],
+		[
+			"Azure",
+			"daveVol1",
+			[
+				12,
+				11,
+				240
+			]
+		],
+		[
+			"Memories",
+			"bambi-joke",
+			[
+				12,
+				181,
+				0
+			]
+		],
+		[
+			"Irreversible UN",
+			"nothing",
+			[
+				255,
+				255,
+				0
+			]
+		],
+		[
+			"Egotistical",
+			"screwed",
+			[
+				12,
+				181,
+				0
 			]
 		]
 	],

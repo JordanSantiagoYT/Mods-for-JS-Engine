@@ -1,0 +1,141 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				10,
+				-164
+			],
+			"fps": 24,
+			"anim": "idle",
+			"name": "idle",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				19,
+				-160
+			],
+			"fps": 24,
+			"anim": "hey",
+			"name": "hey0",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				-9,
+				-170
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"name": "right0",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				26,
+				-150
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"name": "up0",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				9,
+				-170
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"name": "down0",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				52,
+				-166
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"name": "left0",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				-7,
+				-166
+			],
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"name": "rightmiss",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				52,
+				-161
+			],
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"name": "leftmiss",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				26,
+				-150
+			],
+			"fps": 24,
+			"anim": "singUPmiss",
+			"name": "upmiss",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				13,
+				-165
+			],
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"name": "downmiss",
+			"loop": false,
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Dave_insanity_lol",
+	"shake_duration": 0,
+	"position": [
+		0,
+		0
+	],
+	"health_drain": false,
+	"shake_intensity": 0,
+	"healthicon": "daveVol1-cocky",
+	"shake_screen": false,
+	"drain_floor": 0,
+	"flip_x": false,
+	"healthbar_colors": [
+		15,
+		95,
+		255
+	],
+	"drain_amount": 0,
+	"camera_position": [
+		-70,
+		190
+	],
+	"sing_duration": 6.1,
+	"noteskin": null,
+	"scale": 1
+}

@@ -1,0 +1,356 @@
+{
+	"song": {
+		"events": [
+			[
+				27214.28571428571,
+				[
+					[
+						"Camera Bopping",
+						"2",
+						"1"
+					]
+				]
+			],
+			[
+				27428.571428571424,
+				[
+					[
+						"Change Scroll Speed",
+						"1.1",
+						"1"
+					]
+				]
+			],
+			[
+				38011.904761904756,
+				[
+					[
+						"Camera Bopping",
+						"1",
+						"1"
+					]
+				]
+			],
+			[
+				48678.57142857144,
+				[
+					[
+						"Camera Bopping",
+						"1",
+						"2"
+					]
+				]
+			],
+			[
+				50095.23809523811,
+				[
+					[
+						"Set Cam Zoom",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				51428.57142857145,
+				[
+					[
+						"Set Cam Zoom",
+						"default",
+						""
+					]
+				]
+			],
+			[
+				55428.57142857146,
+				[
+					[
+						"Set Cam Zoom",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				56761.90476190479,
+				[
+					[
+						"Set Cam Zoom",
+						"default",
+						""
+					]
+				]
+			],
+			[
+				65428.57142857147,
+				[
+					[
+						"Set Cam Zoom",
+						"0.95",
+						""
+					]
+				]
+			],
+			[
+				65678.57142857148,
+				[
+					[
+						"Set Cam Zoom",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				65928.57142857148,
+				[
+					[
+						"Set Cam Zoom",
+						"1.05",
+						""
+					]
+				]
+			],
+			[
+				66095.23809523814,
+				[
+					[
+						"Tween Camera Zoom",
+						"0.9",
+						"0.27, expoIn"
+					]
+				]
+			],
+			[
+				90761.90476190472,
+				[
+					[
+						"Tween Camera Zoom",
+						"1.6",
+						"0.33, expoIn"
+					]
+				]
+			],
+			[
+				91428.57142857138,
+				[
+					[
+						"Change Character",
+						"dad",
+						"daveNew-cocky"
+					],
+					[
+						"Tween Camera Zoom",
+						"0.9",
+						"1, expoOut"
+					]
+				]
+			],
+			[
+				112678.5714285713,
+				[
+					[
+						"Camera Bopping",
+						"4",
+						"0"
+					]
+				]
+			],
+			[
+				115261.90476190463,
+				[
+					[
+						"Change Character",
+						"gf",
+						"gf-old"
+					],
+					[
+						"Change Character",
+						"bf",
+						"bf-old"
+					],
+					[
+						"Change Character",
+						"dad",
+						"dave-old"
+					]
+				]
+			],
+			[
+				115345.23809523796,
+				[
+					[
+						"Camera Bopping",
+						"2",
+						"1"
+					],
+					[
+						"Set Property",
+						"camZoomingDecay",
+						"1"
+					]
+				]
+			],
+			[
+				136678.57142857127,
+				[
+					[
+						"Camera Bopping",
+						"1",
+						"2"
+					]
+				]
+			],
+			[
+				158011.90476190476,
+				[
+					[
+						"Camera Bopping",
+						"4",
+						"0"
+					]
+				]
+			],
+			[
+				158053.57142857142,
+				[
+					[
+						"Cam Bop Pattern",
+						"step,16,2",
+						"0,6,12"
+					]
+				]
+			],
+			[
+				158095.2380952381,
+				[
+					[
+						"Set Property",
+						"camZoomingDecay",
+						"2.5"
+					],
+					[
+						"Change Character",
+						"dad",
+						"daveNew"
+					],
+					[
+						"Change Character",
+						"gf",
+						"gf"
+					],
+					[
+						"Change Character",
+						"bf",
+						"bf"
+					],
+					[
+						"Play Animation",
+						"singUP",
+						"dad"
+					],
+					[
+						"Play Animation",
+						"singUP",
+						"bf"
+					],
+					[
+						"Camera Follow Pos",
+						"760",
+						"620"
+					],
+					[
+						"Set Cam Zoom",
+						"0.7",
+						""
+					]
+				]
+			],
+			[
+				160761.9047619048,
+				[
+					[
+						"Set Cam Zoom",
+						"0.75",
+						""
+					]
+				]
+			],
+			[
+				163428.57142857148,
+				[
+					[
+						"Set Cam Zoom",
+						"0.8",
+						""
+					]
+				]
+			],
+			[
+				166095.23809523816,
+				[
+					[
+						"Set Cam Zoom",
+						"0.9",
+						""
+					]
+				]
+			],
+			[
+				168678.5714285715,
+				[
+					[
+						"Cam Bop Pattern",
+						"",
+						""
+					],
+					[
+						"Camera Bopping",
+						"4",
+						"1"
+					]
+				]
+			],
+			[
+				168761.90476190485,
+				[
+					[
+						"Tween Camera Zoom",
+						"0.75",
+						"3, quartOut"
+					]
+				]
+			],
+			[
+				171428.57142857154,
+				[
+					[
+						"Tween Camera Zoom",
+						"1.2",
+						"8, expoIn"
+					]
+				]
+			],
+			[
+				179428.5714285716,
+				[
+					[
+						"Tween Camera Zoom",
+						"0.9",
+						"2, expoOut"
+					],
+					[
+						"Camera Follow Pos",
+						"",
+						""
+					],
+					[
+						"Change Scroll Speed",
+						"1",
+						""
+					]
+				]
+			]
+		]
+	}
+}

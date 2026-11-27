@@ -1,0 +1,97 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "idle",
+			"name": "idle",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				30,
+				10
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"name": "right",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				20
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"name": "down",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				40,
+				40
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"name": "up",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				10,
+				20
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"name": "left",
+			"loop": false,
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "hey",
+			"name": "hey",
+			"loop": false,
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/bambi-joke",
+	"shake_duration": 0,
+	"position": [
+		100,
+		420
+	],
+	"health_drain": false,
+	"shake_intensity": 0,
+	"healthicon": "bambi-joke",
+	"shake_screen": false,
+	"drain_floor": 0,
+	"flip_x": true,
+	"healthbar_colors": [
+		12,
+		181,
+		0
+	],
+	"drain_amount": 0,
+	"camera_position": [
+		-40,
+		-50
+	],
+	"sing_duration": 6.1,
+	"noteskin": null,
+	"scale": 1
+}

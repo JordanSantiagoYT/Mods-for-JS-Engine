@@ -152,7 +152,6 @@ local time = 0
 local initialized = false
 
 function initShaderHandler()
-	luaDebugMode = true
 	if initialized then return true end
 	if not shadersEnabled then return false end
 
