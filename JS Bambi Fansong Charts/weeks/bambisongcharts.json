@@ -3662,6 +3662,69 @@
 				181,
 				0
 			]
+		],
+		[
+			"Juxtaposition",
+			"OppoNormal",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"Elliptical",
+			"bambi",
+			[
+				12,
+				181,
+				0
+			]
+		],
+		[
+			"Neutron",
+			"neutron",
+			[
+				12,
+				11,
+				240
+			]
+		],
+		[
+			"evergreen",
+			"bambi",
+			[
+				0,
+				200,
+				0
+			]
+		],
+		[
+			"Blocked Legacy Remake",
+			"bambiOld",
+			[
+				0,
+				185,
+				0
+			]
+		],
+		[
+			"Two Times as Spam",
+			"nothing",
+			[
+				255,
+				181,
+				222
+			]
+		],
+		[
+			"Der Zorn Von Tausend Sonnen",
+			"bambi",
+			[
+				12,
+				181,
+				0
+			]
 		]
 	],
 	"hideFreeplay": false,

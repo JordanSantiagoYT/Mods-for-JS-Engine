@@ -478,6 +478,7 @@ function onDestroy()
     runHaxeCode([[
 		Note.colArray = ['purple', 'blue', 'green', 'red'];
 		Paths.initNote();
+		Note.swagWidth = 160 * 0.7;
 	]]);
     setPropertyFromClass('ClientPrefs', 'noteSplashes', noteSplashesEnabled)
     setPropertyFromClass('ClientPrefs', 'enableColorShader', rgbEnabled)
@@ -620,27 +621,29 @@ function onKeyRelease(key)
 end
 
 function onCountdownStarted()
-	if difficultyName ~= 'Normal' then close() end
-    runHaxeCode([[
-        game.playerStrums.clear();
-        game.opponentStrums.clear();
-        game.strumLineNotes.clear();
-    ]])
-    generateStaticArrows(0)
-    generateStaticArrows(1)
-    generateSingAnimations()
-    generateBinds()
-    runHaxeCode([[
-        for (i in 0...game.playerStrums.length) {
-            game.setOnLuas('defaultPlayerStrumX' + i, game.playerStrums.members[i].x);
-            game.setOnLuas('defaultPlayerStrumY' + i, game.playerStrums.members[i].y);
-        }
-        for (i in 0...game.opponentStrums.length) {
-            game.setOnLuas('defaultOpponentStrumX' + i, game.opponentStrums.members[i].x);
-            game.setOnLuas('defaultOpponentStrumY' + i, game.opponentStrums.members[i].y);
-        }
-    ]])
-	--debugPrint(runHaxeCode('return game.strumLineNotes.length;'))
+    if difficultyName ~= 'Normal' then close()
+    else 
+        runHaxeCode([[
+            game.playerStrums.clear();
+            game.opponentStrums.clear();
+            game.strumLineNotes.clear();
+        ]])
+        generateStaticArrows(0)
+        generateStaticArrows(1)
+        generateSingAnimations()
+        generateBinds()
+        runHaxeCode([[
+            for (i in 0...game.playerStrums.length) {
+                game.setOnLuas('defaultPlayerStrumX' + i, game.playerStrums.members[i].x);
+                game.setOnLuas('defaultPlayerStrumY' + i, game.playerStrums.members[i].y);
+            }
+            for (i in 0...game.opponentStrums.length) {
+                game.setOnLuas('defaultOpponentStrumX' + i, game.opponentStrums.members[i].x);
+                game.setOnLuas('defaultOpponentStrumY' + i, game.opponentStrums.members[i].y);
+            }
+        ]])
+        --debugPrint(runHaxeCode('return game.strumLineNotes.length;'))
+    end
 end
 
 function generateBinds()

@@ -5,6 +5,13 @@ function opponentNoteHit(id, noteData, noteType, isSustainNote)
 	setProperty('dad.specialAnim', true)
     end
 end
+function goodNoteHit(id, noteData, noteType, isSustainNote)
+    if noteType == 'Break Phone Note' then
+	setProperty('boyfriend.holdTimer', 0)
+	characterPlayAnim('boyfriend', 'phoneSmash', true);
+	setProperty('boyfriend.specialAnim', true)
+    end
+end
 function onCreatePost()
 	--Iterate over all notes
 	for i = 0, getProperty('unspawnNotes.length')-1 do

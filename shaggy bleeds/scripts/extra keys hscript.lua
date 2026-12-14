@@ -226,8 +226,8 @@ function generateStaticArrows(player)
             babyArrow.ID = ]]..(i)..[[;
             //babyArrow.updateHitbox();
 
-            babyArrow.width = Math.abs(0.7) * babyArrow.frameWidth;
-            babyArrow.height = Math.abs(0.7) * babyArrow.frameHeight;
+            babyArrow.width = 0.7 * babyArrow.frameWidth;
+            babyArrow.height = 0.7 * babyArrow.frameHeight;
             babyArrow.offset.set(-0.5 * (babyArrow.width - babyArrow.frameWidth), -0.5 * (babyArrow.height - babyArrow.frameHeight));
             babyArrow.centerOrigin();
         ]])
@@ -278,7 +278,6 @@ function onCreatePost()
     addHaxeLibrary('FlxKey', 'flixel.input.keyboard')
     addHaxeLibrary('SwagSong', 'Song')
     addHaxeLibrary('SwagSection', 'Section')
-    addHaxeLibrary('Math')
     addHaxeLibrary('NoteSplash')
     addHaxeLibrary('Std')
     addHaxeLibrary('FlxMath', 'flixel.math')
@@ -401,7 +400,7 @@ function reparseChart()
 
 					stepCrochet = 15000 / currentBPMLol;
 		
-					var roundSus:Int = Math.round(swagNote.sustainLength / stepCrochet);
+					var roundSus:Int = Std.int(swagNote.sustainLength / stepCrochet + 0.5);
 					if (roundSus > 0) {
 						for (susNote in 0...roundSus + 1) {
                             //also didnt want to do all of this but hscript doesnt support casting :sob: also had to use a while loop because for loops fucking die here
