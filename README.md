@@ -16,6 +16,8 @@ To download the charts, you have to download all of them at once because of how 
 
 *They are not updated every time I make a new video. I update it every time I feel like updating it.
 
+ALSO, you are free to upload the separate versions of these mods on whatever pages you like! (Even though you can already get most of them separate from the Releases page.)
+
 1. Press the green button labeled "Code"
 
 ![image](https://github.com/user-attachments/assets/ec0cfcbe-57c2-4a13-bf46-dde5320c033a)
